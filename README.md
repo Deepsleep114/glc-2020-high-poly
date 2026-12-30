@@ -1,6 +1,6 @@
 # 奔驰 GLC 2020 款（带内饰）高精度 3D 汽车模型
 
-**[下载高精度模型 · 515.8 MiB](https://github.com/Deepsleep114/glc-2020-high-poly/releases/download/v1.0.0/GLC2020-High-Poly.zip)**　·　[全部发布文件](https://github.com/Deepsleep114/glc-2020-high-poly/releases/tag/v1.0.0)　·　[360° 视频](media/GLC2020-High-Poly-360.mp4)　·　[游戏 MOD 优化版](https://github.com/Deepsleep114/glc-2020-mod)
+**[下载高精度模型 · 515.8 MiB](https://github.com/Deepsleep114/glc-2020-high-poly/releases/download/v1.0.0/GLC2020-High-Poly.zip)**　·　[全部发布文件](https://github.com/Deepsleep114/glc-2020-high-poly/releases/tag/v1.0.0)　·　[360° 视频](media/GLC2020-High-Poly-360.mp4)　·　[游戏 MOD 优化版](https://github.com/Deepsleep114/glc-2020-for-mod)
 
 ![奔驰 GLC 高精度原版后侧视图](images/02-rear.jpg)
 
@@ -24,7 +24,7 @@
 
 网格数据来自 Blender 5.3.1 导入原始 FBX 后的统计。不同格式的三角化和材质表现可能有差异。
 
-如果你想用这辆车制作游戏 MOD，可以看看 [GLC 2020 游戏优化版](https://github.com/Deepsleep114/glc-2020-mod)。优化版有 899,684 个三角面，较原版减少约 64.3%，提供 Blender 工程、FBX 和分件轴心数据。
+如果你想用这辆车制作游戏 MOD，可以看看 [GLC 2020 游戏优化版](https://github.com/Deepsleep114/glc-2020-for-mod)。优化版有 899,684 个三角面，较原版减少约 64.3%，提供 Blender 工程、FBX 和分件轴心数据。
 
 ## 360° 环绕
 
